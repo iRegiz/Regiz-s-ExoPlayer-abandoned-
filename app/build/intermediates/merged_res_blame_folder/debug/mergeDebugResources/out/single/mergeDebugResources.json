@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.exoplayerapp-debug-25:/layout_activity_main.xml.flat",
+        "source": "com.example.exoplayerapp-main-27:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\9.6.0\\com.example.exoplayerapp-debug-25:\\drawable_app_background.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\9.6.0\\com.example.exoplayerapp-main-27:\\drawable\\app_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\9.6.0\\com.example.exoplayerapp-debug-25:\\layout_item_track.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\9.6.0\\com.example.exoplayerapp-main-27:\\layout\\item_track.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\9.6.0\\com.example.exoplayerapp-debug-25:\\drawable-nodpi_img_20261115_163250.jpg.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\9.6.0\\com.example.exoplayerapp-main-27:\\drawable-nodpi\\img_20261115_163250.jpg"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\9.6.0\\com.example.exoplayerapp-debug-25:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\9.6.0\\com.example.exoplayerapp-main-27:\\layout\\activity_main.xml"
+    }
+]

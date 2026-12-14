@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+drawable app_background
+drawable img_20261115_163250
+id artist
+id emptyText
+id playerControls
+id refreshButton
+id title
+id trackList
+layout activity_main
+layout item_track
+string app_name
+string load_error
+string no_mp3
+string no_permission
+string pick_video
+string playback_error
+string refresh_list
+string unknown_title
+style Theme.ExoPlayerApp

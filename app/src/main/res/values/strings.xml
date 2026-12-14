@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ExoPlayer App</string>
+    <string name="pick_video">Выбрать видео</string>
+    <string name="refresh_list">Обновить список</string>
+    <string name="no_permission">Нет доступа к музыке. Разреши доступ и нажми «Обновить список».</string>
+    <string name="no_mp3">MP3-файлов на устройстве не найдено.</string>
+    <string name="load_error">Не удалось прочитать список музыки.</string>
+    <string name="playback_error">Ошибка воспроизведения</string>
+    <string name="unknown_title">Без названия</string>
+    <style name="Theme.ExoPlayerApp" parent="android:Theme.DeviceDefault">
+        <item name="android:windowBackground">@drawable/app_background</item>
+    </style>
+</resources>
