@@ -1,5 +1,9 @@
 # ExoPlayerApp — плеер видео и mp3 на Media3/ExoPlayer
 
+Всё сделано с помощью Claud!!! Не надо меня бить ногами, я сам с этим прикрасно спарвлюсь 
+
+Everything was done with the help of Claude!!! No need to kick me—I’m perfectly capable of doing that myself!
+
 ## Что умеет
 - Играет один видеофайл (кнопка "Выбрать видео").
 - Показывает ВСЕ mp3 с телефона списком; тап по треку запускает его, весь
